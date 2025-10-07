@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="org.funcionarios.controller.MainController">
+    <top> <MenuBar> <Menu text="Funcionários"> <MenuItem text="Cadastrar" onAction="#abrirCadastro"/>
+        <MenuItem text="Consultar/Listar" onAction="#abrirLista"/>
+        <SeparatorMenuItem/> <MenuItem text="Sair" onAction="#sair"/>
+    </Menu>
+    </MenuBar>
+    </top> <center> <Label text="Sistema de Gerenciamento de Funcionários" style="-fx-font-size: 18px; -fx-padding: 20px;"/>
+</center>
+</BorderPane>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="org.funcionarios.controller.CadastroController"
+      spacing="10" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Cadastro de Funcionário" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <GridPane hgap="10" vgap="10">
+        <columnConstraints>
+            <ColumnConstraints halignment="RIGHT"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <!-- Campos de Dados Pessoais -->
+        <Label text="Nome:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNome" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="CPF:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCpf" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Cargo:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCargo" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Salário:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtSalario" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Nascimento:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNascimento" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Data Contrato:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtContrato" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+        <!-- Campos de Endereço -->
+        <Label text="Rua:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtRua" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+        <Label text="Número:" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtNumero" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+
+        <Label text="Bairro:" GridPane.rowIndex="8" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtBairro" GridPane.rowIndex="8" GridPane.columnIndex="1"/>
+
+        <Label text="Cidade:" GridPane.rowIndex="9" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtCidade" GridPane.rowIndex="9" GridPane.columnIndex="1"/>
+
+        <Label text="Estado:" GridPane.rowIndex="10" GridPane.columnIndex="0"/>
+        <TextField fx:id="txtEstado" GridPane.rowIndex="10" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <!-- Botões -->
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Salvar" fx:id="btnSalvar" onAction="#salvar"/>
+        <Button text="Cancelar" fx:id="btnCancelar" onAction="#cancelar"/>
+    </HBox>
+
+</VBox>

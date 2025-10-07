@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="org.funcionarios.controller.ListaController"
+      spacing="10" alignment="CENTER">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Lista de Funcionários" style="-fx-font-size: 18px; -fx-font-weight: bold;"/>
+
+    <!-- Campo de Busca -->
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Buscar por CPF:"/>
+        <TextField fx:id="txtBuscaCpf" promptText="Digite o CPF"/>
+        <Button text="Buscar" fx:id="btnBuscar" onAction="#buscar"/>
+    </HBox>
+
+    <!-- Tabela de Funcionários -->
+    <TableView fx:id="tabelaFuncionarios" prefHeight="400">
+        <columns>
+            <TableColumn fx:id="colNome" text="Nome" prefWidth="150"/>
+            <TableColumn fx:id="colCpf" text="CPF" prefWidth="120"/>
+            <TableColumn fx:id="colCargo" text="Cargo" prefWidth="100"/>
+            <TableColumn fx:id="colSalario" text="Salário" prefWidth="100"/>
+            <TableColumn fx:id="colBairro" text="Bairro" prefWidth="120"/>
+            <TableColumn fx:id="colCidade" text="Cidade" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+    <!-- Botões de Ação -->
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Excluir" fx:id="btnExcluir" onAction="#excluir"/>
+        <Button text="Voltar" fx:id="btnVoltar" onAction="#voltar"/>
+    </HBox>
+
+</VBox>
